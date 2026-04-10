@@ -87,3 +87,5 @@ twilio_config.json
 credentials.json
 secrets.json
 config/local.properties
+
+application.properties
