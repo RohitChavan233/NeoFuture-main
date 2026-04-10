@@ -89,3 +89,5 @@ secrets.json
 config/local.properties
 
 application.properties
+
+Mocktest/src/main/resources/application.properties
